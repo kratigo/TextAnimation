@@ -3,11 +3,11 @@
     internal class Program
     {
         static string CONSOLE_TITLE = "Изи анимка йоу";
-        static string emoji = " T-T"; 
+        static string emoji = " T-T"; //фундаментальный эмодзи
 
-        static int lenght = 25; 
-        static int text_update_delay = 300; 
-        static int color_update_delay = 1000; 
+        static int lenght = 25; //количество повторений в строке
+        static int text_update_delay = 300; //задержка между перемещением текста
+        static int color_update_delay = 1000; //задержка между изменением цвета
 
         private static List<ConsoleColor> _colors = new List<ConsoleColor>()
         {
